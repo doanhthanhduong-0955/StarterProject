@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/doanhthanhduong-0955/StarterProject/compare/devopslab-api-v0.3.0...devopslab-api-v0.4.0) (2026-12-18)
+
+
+### Features
+
+* add small change ([6341ffb](https://github.com/doanhthanhduong-0955/StarterProject/commit/6341ffba0a4000d63a259278cd5eec01d593a088))
+
 ## [0.3.0](https://github.com/doanhthanhduong-0955/StarterProject/compare/devopslab-api-v0.2.0...devopslab-api-v0.3.0) (2026-12-18)
 
 
