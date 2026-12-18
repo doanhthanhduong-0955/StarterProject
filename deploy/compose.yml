@@ -57,6 +57,9 @@ services:
     environment:
       ASPNETCORE_ENVIRONMENT: "${ASPNETCORE_ENVIRONMENT:?ASPNETCORE_ENVIRONMENT is not set - it is an environment variable}"
       ASPNETCORE_HTTP_PORTS: "8080"
+      # Session 10: demo catalogue data. Staging seeds anyway (non-Production);
+      # Production seeds only when this variable is true.
+      SeedDemoData: "${SEED_DEMO_DATA:-false}"
       ConnectionStrings__Default: >-
         Server=sqlserver,1433;Database=DevOpsLab;User Id=sa;
         Password=${MSSQL_SA_PASSWORD:?MSSQL_SA_PASSWORD is not set - it is an environment secret};
