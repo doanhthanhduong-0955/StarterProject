@@ -38,7 +38,11 @@ public sealed class Product
     public int StockQuantity { get; private set; }
     public bool IsActive { get; private set; }
     public DateTime CreatedAtUtc { get; private set; }
-
+    // Expand (Session 10): the column exists; nothing reads or writes it yet.
+    // Example for a text column `Title` — replace name and type with your brief's column(s):
+    //   text: string?   |   integer: int?   |   price/money: decimal?   |   flag: bool?
+    public string? Title { get; private set; }
+    
     public static Product Create(Guid categoryId, string sku, string name, decimal price, int stockQuantity)
     {
         if (categoryId == Guid.Empty)
